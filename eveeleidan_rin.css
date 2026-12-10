@@ -26,7 +26,7 @@ body {
     min-height: 100vh;
     font-family: Georgia,"Times New Roman",serif !important;
     background-color: var(--dark-forest) !important;
-    background-image: url(https://ibb.co/KxgnvzxH);
+    background-image: url(https://i.ibb.co/gZ8YKFZC/1.png);
     background-position: left bottom;
     background-repeat: no-repeat;
     background-attachment: fixed;
@@ -421,7 +421,7 @@ div.likebutton {
     left: -30px;
     width: 70%;
     z-index: -1;
-    background: url("https://ibb.co/ZpY0bDq2") left center / contain no-repeat;
+    background: url("https://i.ibb.co/4nYH0rh1/5.png") left center / contain no-repeat;
 }
 
 /* ========================================
@@ -1105,7 +1105,7 @@ div#beon-fnplayer {
 .podcast-player {
     box-sizing: border-box;
     padding: 10px 14px;
-    background: #444341 url("https://ibb.co/qFnfrPvt") no-repeat left center;
+    background: #444341 url("https://i.ibb.co/LhPWZ23L/image.png") no-repeat left center;
     background-size: auto 100%;
     border: 1px solid #716a66;
 }
