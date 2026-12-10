@@ -334,7 +334,7 @@ body:is(.theme-zont, .bodybg:not(.theme-svitok):not(.theme-noch))
 .post-content,
 .comment-content {
     border: 30px solid transparent !important;
-    border-image-source: url(https://i1.beon.fun/27/80/8027/19/1968219/222-kopiya.png) !important;
+    border-image-source: url() !important;
     border-image-slice: 115 200 125 166 fill !important;
     border-image-width: 70px 119px 80px 100px !important;
     border-image-repeat: round !important;
