@@ -26,7 +26,7 @@ body {
     min-height: 100vh;
     font-family: Georgia,"Times New Roman",serif !important;
     background-color: var(--dark-forest) !important;
-    background-image: url(https://i1.beon.fun/27/80/8027/0/1968200/Dojdlivyy-vecher-u-okna-kopiya1.png);
+    background-image: url(https://ibb.co/KxgnvzxH);
     background-position: left bottom;
     background-repeat: no-repeat;
     background-attachment: fixed;
@@ -421,7 +421,7 @@ div.likebutton {
     left: -30px;
     width: 70%;
     z-index: -1;
-    background: url("https://i1.beon.fun/27/80/8027/98/1978898/Bez-imeni-5.png") left center / contain no-repeat;
+    background: url("https://ibb.co/ZpY0bDq2") left center / contain no-repeat;
 }
 
 /* ========================================
@@ -483,9 +483,8 @@ span[onclick*="window.scroll"]:hover::after {
 🌸 НАВИГАЦИЯЯЯЯ
 ======================================== */
 
-/* ── ОБЩАЯ ОСНОВА ── */
 #app nav.navbar {
-    --nb-btn: 42px; /* размер кнопок-иконок */
+    --nb-btn: 42px;
     box-sizing: border-box !important;
     width: 100% !important;
     margin: 0 !important;
@@ -508,7 +507,6 @@ span[onclick*="window.scroll"]:hover::after {
     padding: 0 !important;
 }
 
-/* ── НАДПИСЬ БЕОН, ПРОФИЛЬ И КНОПКА ВНИЗ ── */
 #app nav.navbar .navbar-brand,
 #app nav.navbar .m2,
 #app nav.navbar .mobile-scroll-down {
@@ -1107,7 +1105,7 @@ div#beon-fnplayer {
 .podcast-player {
     box-sizing: border-box;
     padding: 10px 14px;
-    background: #444341 url("https://i1.beon.fun/27/80/8027/32/1978732/Dojdlivyy-vecher-u-okna-kopiya.png") no-repeat left center;
+    background: #444341 url("https://ibb.co/qFnfrPvt") no-repeat left center;
     background-size: auto 100%;
     border: 1px solid #716a66;
 }
@@ -1145,7 +1143,7 @@ div.podcast-player .podcast-player__speed-value {
     background: transparent;
     cursor: pointer;
     outline: none;
-    clip-path: inset(6px 0); /* оставляем видимой только полоску 2px по центру */
+    clip-path: inset(6px 0);
 }
 
 .podcast-player input[type="range"]::-webkit-slider-runnable-track {
@@ -1163,7 +1161,7 @@ div.podcast-player .podcast-player__speed-value {
     border: 0;
     border-radius: 0;
     background: #99999966;
-    box-shadow: -100vw 0 0 100vw #99999966; /* заливка пройденной части */
+    box-shadow: -100vw 0 0 100vw #99999966;
 }
 
 .podcast-player input[type="range"]::-moz-range-track {
